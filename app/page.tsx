@@ -1,3 +1,5 @@
+"use client";
+
 import Navbar from "@/components/layout/Navbar";
 import HeroSection from "@/components/home/HeroSection";
 import UploadSection from "@/components/home/UploadSection";
@@ -15,11 +17,14 @@ export default function Home() {
 
         <section className="grid gap-6 lg:grid-cols-2">
           <UploadSection />
+
           <JobDescription />
         </section>
 
         <div className="flex justify-center">
-          <AnalyzeButton />
+          <div className="w-full max-w-md">
+            <AnalyzeButton />
+          </div>
         </div>
 
         <ResultsSection />
